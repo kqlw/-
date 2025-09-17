@@ -1,0 +1,12 @@
+
+
+for(f in factors)
+{
+ 
+  print(f)
+  
+  
+  print(length( levels(df_factor[[f]])))
+
+}
+
